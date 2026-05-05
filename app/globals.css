@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-feature-settings: "kern" 1, "palt" 1;
+  }
+
+  body {
+    @apply bg-bg text-ink-primary;
+    font-family: 'Inter', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', sans-serif;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 日本語の改行ルール */
+  body, p, span, div, li, td, th, label, input, textarea, button {
+    line-break: strict;
+    overflow-wrap: break-word;
+    word-break: normal;
+  }
+
+  /* 数値カラム用 */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
